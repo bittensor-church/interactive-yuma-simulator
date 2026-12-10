@@ -1,0 +1,13 @@
+name: Security
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  advisory:
+    uses: reef-technologies/rt-security/.github/workflows/advisory.yml@master
