@@ -1,0 +1,128 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://github.com/bittensor-church/interactive-yuma-simulator/blob/master/.vex/starlette.json",
+  "author": "Reef Technologies",
+  "timestamp": "2026-12-10T14:24:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "GHSA-86qp-5c8j-p5mr",
+        "aliases": [
+          "CVE-2026-48710"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/starlette@0.37.2"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "Starlette comes only through bittensor 9.6.0, which requires FastAPI 0.110. The application serves HTTP with Django on uvicorn and runs no Starlette or FastAPI app and no bittensor Axon server. Upgrading to bittensor 11, which does not depend on FastAPI, removes Starlette.",
+      "expires": "2027-03-10"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-2c2j-9gv5-cj73",
+        "aliases": [
+          "CVE-2025-54121"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/starlette@0.37.2"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "Starlette comes only through bittensor 9.6.0, which requires FastAPI 0.110. The application serves HTTP with Django on uvicorn and runs no Starlette or FastAPI app and no bittensor Axon server. Upgrading to bittensor 11, which does not depend on FastAPI, removes Starlette.",
+      "expires": "2027-03-10"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-82w8-qh3p-5jfq",
+        "aliases": [
+          "CVE-2026-54283"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/starlette@0.37.2"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "Starlette comes only through bittensor 9.6.0, which requires FastAPI 0.110. The application serves HTTP with Django on uvicorn and runs no Starlette or FastAPI app and no bittensor Axon server. Upgrading to bittensor 11, which does not depend on FastAPI, removes Starlette.",
+      "expires": "2027-03-10"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-f96h-pmfr-66vw",
+        "aliases": [
+          "CVE-2024-47874"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/starlette@0.37.2"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "Starlette comes only through bittensor 9.6.0, which requires FastAPI 0.110. The application serves HTTP with Django on uvicorn and runs no Starlette or FastAPI app and no bittensor Axon server. Upgrading to bittensor 11, which does not depend on FastAPI, removes Starlette.",
+      "expires": "2027-03-10"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-jp82-jpqv-5vv3",
+        "aliases": [
+          "CVE-2026-54282"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/starlette@0.37.2"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "Starlette comes only through bittensor 9.6.0, which requires FastAPI 0.110. The application serves HTTP with Django on uvicorn and runs no Starlette or FastAPI app and no bittensor Axon server. Upgrading to bittensor 11, which does not depend on FastAPI, removes Starlette.",
+      "expires": "2027-03-10"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-wqp7-x3pw-xc5r",
+        "aliases": [
+          "CVE-2026-48818"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/starlette@0.37.2"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "Starlette comes only through bittensor 9.6.0, which requires FastAPI 0.110. The application serves HTTP with Django on uvicorn and runs no Starlette or FastAPI app and no bittensor Axon server. Upgrading to bittensor 11, which does not depend on FastAPI, removes Starlette.",
+      "expires": "2027-03-10"
+    },
+    {
+      "vulnerability": {
+        "name": "GHSA-x746-7m8f-x49c",
+        "aliases": [
+          "CVE-2026-48817"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/starlette@0.37.2"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "Starlette comes only through bittensor 9.6.0, which requires FastAPI 0.110. The application serves HTTP with Django on uvicorn and runs no Starlette or FastAPI app and no bittensor Axon server. Upgrading to bittensor 11, which does not depend on FastAPI, removes Starlette.",
+      "expires": "2027-03-10"
+    }
+  ]
+}
