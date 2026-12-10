@@ -46,6 +46,9 @@ ENV DEBIAN_FRONTEND=${DEBIAN_FRONTEND}
 
 ARG DEPLOY_SHA
 ENV DEPLOY_SHA=$DEPLOY_SHA
+# The source and the commit let a scan of the running image name what it was built from.
+LABEL org.opencontainers.image.source="https://github.com/bittensor-church/interactive-yuma-simulator" \
+      org.opencontainers.image.revision="$DEPLOY_SHA"
 
 RUN apt-get update \
   && apt-get install -y --no-install-recommends wget \
