@@ -1,0 +1,1114 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://github.com/bittensor-church/interactive-yuma-simulator/blob/master/.vex/gosu.json",
+  "author": "Reef Technologies",
+  "timestamp": "2026-12-11T08:32:40Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "GO-2025-4010",
+        "aliases": [
+          "CVE-2025-47912"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4014",
+        "aliases": [
+          "CVE-2025-58183"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4011",
+        "aliases": [
+          "CVE-2025-58185"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4012",
+        "aliases": [
+          "CVE-2025-58186"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4007",
+        "aliases": [
+          "CVE-2025-58187"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4013",
+        "aliases": [
+          "CVE-2025-58188"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4008",
+        "aliases": [
+          "CVE-2025-58189"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4009",
+        "aliases": [
+          "CVE-2025-61723"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4015",
+        "aliases": [
+          "CVE-2025-61724"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4006",
+        "aliases": [
+          "CVE-2025-61725"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4341",
+        "aliases": [
+          "CVE-2025-61726"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4175",
+        "aliases": [
+          "CVE-2025-61727"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4342",
+        "aliases": [
+          "CVE-2025-61728"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2025-4155",
+        "aliases": [
+          "CVE-2025-61729"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4340",
+        "aliases": [
+          "CVE-2025-61730"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4337",
+        "aliases": [
+          "CVE-2025-68121"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6809",
+        "aliases": [
+          "CVE-2026-111943"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4601",
+        "aliases": [
+          "CVE-2026-25679"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4602",
+        "aliases": [
+          "CVE-2026-27139"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the package but not the vulnerable functions in gosu 1.19 (postgres:14-alpine) or 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4603",
+        "aliases": [
+          "CVE-2026-27142"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-5037",
+        "aliases": [
+          "CVE-2026-27145"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4947",
+        "aliases": [
+          "CVE-2026-32280"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4946",
+        "aliases": [
+          "CVE-2026-32281"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4864",
+        "aliases": [
+          "CVE-2026-32282"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the package but not the vulnerable functions in gosu 1.19 (postgres:14-alpine) or 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4870",
+        "aliases": [
+          "CVE-2026-32283"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4869",
+        "aliases": [
+          "CVE-2026-32288"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4865",
+        "aliases": [
+          "CVE-2026-32289"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4981",
+        "aliases": [
+          "CVE-2026-33811"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4918",
+        "aliases": [
+          "CVE-2026-33814"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-5972",
+        "aliases": [
+          "CVE-2026-33818"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4986",
+        "aliases": [
+          "CVE-2026-39820"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-5026",
+        "aliases": [
+          "CVE-2026-39821"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4970",
+        "aliases": [
+          "CVE-2026-39822"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the package but not the vulnerable functions in gosu 1.19 (postgres:14-alpine) or 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4982",
+        "aliases": [
+          "CVE-2026-39823"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4976",
+        "aliases": [
+          "CVE-2026-39825"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4980",
+        "aliases": [
+          "CVE-2026-39826"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4971",
+        "aliases": [
+          "CVE-2026-39836"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-4977",
+        "aliases": [
+          "CVE-2026-42499"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-5038",
+        "aliases": [
+          "CVE-2026-42504"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-5856",
+        "aliases": [
+          "CVE-2026-42505"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-5039",
+        "aliases": [
+          "CVE-2026-42507"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6089",
+        "aliases": [
+          "CVE-2026-56853"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6604",
+        "aliases": [
+          "CVE-2026-56857"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. The vulnerable code is built only for windows, and gosu is a Linux binary.",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6091",
+        "aliases": [
+          "CVE-2026-56858"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6088",
+        "aliases": [
+          "CVE-2026-56859"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6218",
+        "aliases": [
+          "CVE-2026-56860"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6090",
+        "aliases": [
+          "CVE-2026-56862"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6605",
+        "aliases": [
+          "CVE-2026-56866"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6603",
+        "aliases": [
+          "CVE-2026-78659"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6610",
+        "aliases": [
+          "CVE-2026-78660"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6612",
+        "aliases": [
+          "CVE-2026-78663"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6609",
+        "aliases": [
+          "CVE-2026-78667"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6611",
+        "aliases": [
+          "CVE-2026-78669"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6613",
+        "aliases": [
+          "CVE-2026-94439"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6608",
+        "aliases": [
+          "CVE-2026-94440"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6599",
+        "aliases": [
+          "CVE-2026-94448"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6600",
+        "aliases": [
+          "CVE-2026-97030"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6607",
+        "aliases": [
+          "CVE-2026-97031"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6617",
+        "aliases": [
+          "CVE-2026-97032"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-7051",
+        "aliases": [
+          "CVE-2026-97044"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-7052",
+        "aliases": [
+          "CVE-2026-97047"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-7037",
+        "aliases": [
+          "CVE-2026-97048"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-7039",
+        "aliases": [
+          "CVE-2026-97049"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-7049",
+        "aliases": [
+          "CVE-2026-97053"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    },
+    {
+      "vulnerability": {
+        "name": "GO-2026-6859",
+        "aliases": [
+          "CVE-2026-97054"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:golang/stdlib@1.24.6"
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present",
+      "impact_statement": "gosu, the only Go program in the postgres image, runs once at start to switch to the postgres user. govulncheck v1.11.0 in binary mode finds the vulnerable package in neither gosu 1.19 (postgres:14-alpine) nor 1.20 (postgres:17).",
+      "expires": "2027-03-11"
+    }
+  ]
+}
