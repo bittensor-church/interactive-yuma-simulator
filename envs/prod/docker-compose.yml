@@ -15,7 +15,7 @@ services:
         tag: '{{.Name}}'
 
   db:
-    image: postgres:14-alpine
+    image: postgres:17-alpine
     healthcheck:
       test: pg_isready -U ${POSTGRES_USER} || exit 1
     restart: unless-stopped
@@ -25,7 +25,9 @@ services:
       - POSTGRES_USER=${POSTGRES_USER}
       - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
     volumes:
-      - ./db/data:/var/lib/postgresql/data
+      # One data directory per PostgreSQL major version: a server cannot open the data of an
+      # older major version, and the previous directory stays untouched as a way back.
+      - ./db/data-17:/var/lib/postgresql/data
     logging:
       <<: *logging
 
