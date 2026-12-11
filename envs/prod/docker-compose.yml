@@ -110,8 +110,40 @@ services:
     logging:
       <<: *logging
 
+  # Host collector of the vulnerability scanning (RT-135): once a day it uploads the host
+  # record and the SBOMs of the running images. Idle until RT_SECURITY_* are set in .env.
+  # https://github.com/reef-technologies/rt-security/tree/master/collector
+  rt-security-collector:
+    image: ghcr.io/reef-technologies/rt-security-collector:1.0.0
+    container_name: rt-security-collector
+    init: true
+    restart: unless-stopped
+    environment:
+      - HOST_ID=${RT_SECURITY_HOST_ID:-}
+      - BUCKET=${RT_SECURITY_BUCKET:-}
+      - AWS_DEFAULT_REGION=${RT_SECURITY_REGION:-}
+      - AWS_ACCESS_KEY_ID=${RT_SECURITY_ACCESS_KEY_ID:-}
+      - AWS_SECRET_ACCESS_KEY=${RT_SECURITY_SECRET_ACCESS_KEY:-}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /var/lib/dpkg:/hostpkg/var/lib/dpkg:ro
+      - /etc/os-release:/hostpkg/etc/os-release:ro
+      - /usr/lib/os-release:/hostpkg/usr/lib/os-release:ro
+      - /etc/apt:/host/etc/apt:ro
+      - /var/lib/apt:/host/var/lib/apt:ro
+      - /etc/systemd/system:/host/etc/systemd/system:ro
+      - /var/log:/host/var/log:ro
+      - /run:/host/run:ro
+      - /usr/local:/host/usr/local:ro
+      - rt-security-collector:/var/lib/rt-security-collector
+    mem_limit: 1536m
+    cpus: 1
+    logging:
+      <<: *logging
+
 volumes:
   backend-static:
   backups:
   gunicorn-socket:
   promtail-data:
+  rt-security-collector:
