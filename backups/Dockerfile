@@ -13,4 +13,8 @@ COPY --chmod=0644 cron.d/backup /etc/cron.d/backup
 COPY bin ./
 RUN uv venv --python 3.11 .venv && uv pip install -r requirements.txt
 
+ARG DEPLOY_SHA
+LABEL org.opencontainers.image.source="https://github.com/bittensor-church/interactive-yuma-simulator" \
+      org.opencontainers.image.revision="$DEPLOY_SHA"
+
 CMD ["/docker-entrypoint.sh"]
