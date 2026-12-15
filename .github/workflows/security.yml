@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   advisory:
-    uses: reef-technologies/rt-security/.github/workflows/advisory.yml@v1.1.1
+    uses: reef-technologies/rt-security/.github/workflows/advisory.yml@v1
