@@ -110,8 +110,37 @@ services:
     logging:
       <<: *logging
 
+  # Host collector of the vulnerability scanning (RT-135): once a day it uploads the host
+  # record and the SBOMs of the running images. Idle until RT_SECURITY_GATEWAY_* are set in .env.
+  # https://github.com/reef-technologies/rt-security/tree/master/collector
+  rt-security-collector:
+    image: ghcr.io/reef-technologies/rt-security-collector:1.1.0@sha256:6c07b704c17339328355f4b02a48fcf4fba323c46393051f362fdc5824459ab4
+    init: true
+    restart: unless-stopped
+    environment:
+      - GATEWAY_URL=${RT_SECURITY_GATEWAY_URL:-}
+      - GATEWAY_USER=${RT_SECURITY_GATEWAY_USER:-}
+      - GATEWAY_PASSWORD=${RT_SECURITY_GATEWAY_PASSWORD:-}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /var/lib/dpkg:/hostpkg/var/lib/dpkg:ro
+      - /etc/os-release:/hostpkg/etc/os-release:ro
+      - /usr/lib/os-release:/hostpkg/usr/lib/os-release:ro
+      - /etc/apt:/host/etc/apt:ro
+      - /var/lib/apt:/host/var/lib/apt:ro
+      - /etc/systemd/system:/host/etc/systemd/system:ro
+      - /var/log:/host/var/log:ro
+      - /run:/host/run:ro
+      - /usr/local:/host/usr/local:ro
+      - rt-security-collector:/var/lib/rt-security-collector
+    mem_limit: 1536m
+    cpus: 1
+    logging:
+      <<: *logging
+
 volumes:
   backend-static:
   backups:
   gunicorn-socket:
   promtail-data:
+  rt-security-collector:
