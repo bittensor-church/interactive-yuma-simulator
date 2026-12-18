@@ -18,16 +18,13 @@ on:
     # Base images get rebuilt under the same tag, so the images change without a commit.
     - cron: "17 4 * * 1"
   workflow_dispatch:
-  # For the trial only: a run that counts every vulnerability, as the weekly one will.
-  push:
-    branches: [image-security-check]
 
 permissions:
   contents: read
 
 jobs:
   images:
-    uses: reef-technologies/rt-security/.github/workflows/advisory.yml@image-scan  # for the trial only: the branch of reef-technologies/rt-security#11
+    uses: reef-technologies/rt-security/.github/workflows/advisory.yml@v1
     with:
       compose-file: docker-compose.yml
       setup: ./setup-prod.sh
