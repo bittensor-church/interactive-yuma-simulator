@@ -54,3 +54,8 @@ docker images --quiet --filter=dangling=true \
 # Drop build cache that no build has used for a week; otherwise every dependency rebuild
 # leaves its layers behind until the disk fills up
 docker builder prune -f --filter "until=168h" || true
+
+# Install the rt-security collector on the host, once. From then on it runs every day by itself, outside this
+# Compose project, and updates itself. Without LOKI_USER and LOKI_PASSWORD in .env there is nothing to
+# install. Neither that nor a failure fails the deploy.
+./bin/rt-security-collector.sh install --login-file .env || true
